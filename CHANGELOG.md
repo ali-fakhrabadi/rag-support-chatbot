@@ -4,6 +4,15 @@ All notable changes to this project. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.0.0] - 2026-12-10
+
+First tagged release. No code changes since 0.1.0.
+
+### Added
+
+- Demo GIF at the top of the README, recorded from the lab deployment.
+- Issue templates, a Discussions link and private vulnerability reporting.
+
 ## [0.1.0] - 2026-11-19
 
 First public version.
