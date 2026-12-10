@@ -8,7 +8,11 @@ A self-hosted assistant that answers questions from a team's own documents. Ever
 the passage it comes from, the assistant says so when the documents don't cover a question,
 each workspace only ever sees its own data, and it runs with a local model.
 
-![Cited answer with the source passage open](assets/screenshots/06-source-passage.png)
+![A question, a cited answer from the local model and the source passage it came from, recorded from the running system](assets/demo/07-rag-cited-answer-demo.gif)
+
+*Recorded from the lab deployment with a local Llama 3.1 8B on a CPU-only host: most of the 71 s wait for
+the model is shown 20x faster, the rest plays at 1.25x. Still screenshots:
+[cited answer and source passage](assets/screenshots/06-source-passage.png).*
 
 > **Independent reference project.** Built and measured by me on my own lab machines with a
 > synthetic document set. It is not client work, and the numbers below come only from the runs
