@@ -62,8 +62,11 @@ services:
       interval: 5s
       timeout: 3s
       retries: 20
+    # Start as the image's redis user (999:1000). Started as root, the entrypoint first runs
+    # `find /data ... -exec chown`, which needs CAP_DAC_OVERRIDE to enter appendonlydir
+    # (mode 700): with all capabilities dropped, Redis then fails on every restart.
+    user: "999:1000"
     cap_drop: [ALL]
-    cap_add: [SETUID, SETGID]
     security_opt: ["no-new-privileges:true"]
     networks: [data]
 
