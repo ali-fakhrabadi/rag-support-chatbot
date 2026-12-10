@@ -13,6 +13,11 @@ All notable changes to this project. The format follows
   `appendonlydir` with all capabilities dropped. The `SETUID`/`SETGID` capabilities it needed
   are gone too.
 
+### Security
+
+- Web image: nginx 1.30.7 from nginx.org's signed repository (Trivy found CVEs in 1.30.6);
+  the unused dynamic modules are removed.
+
 ## [1.0.0] - 2026-12-10
 
 First tagged release. No code changes since 0.1.0.
